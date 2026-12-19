@@ -42,6 +42,14 @@
 | **[Deepfake Detection](https://github.com/Abdulmoueed6Alvi/Deepfake_detection)** | Two-stream CNN using spatial and frequency features to detect synthetic media | Python, TensorFlow, OpenCV |
 | **[AI Health Diagnosis](https://github.com/Abdulmoueed6Alvi/AI-Health-Detection)** | Hybrid rule-based + ML diagnosis with probability scores; led a 4-person team | Python, Scikit-learn |
 
+### Open-source packages
+| Package | What it does | Install |
+|---|---|---|
+| **[humandate](https://github.com/Abdulmoueed6Alvi/humandate)** | Parse human-written dates ("tomorrow at 5pm", "next Friday") in Rust | [crates.io](https://crates.io/crates/humandate) |
+| **[textdates](https://github.com/Abdulmoueed6Alvi/textdates)** | Find natural-language dates in text, with positions (Python) | [PyPI](https://pypi.org/project/textdates/) |
+| **[TextDates.NET](https://github.com/Abdulmoueed6Alvi/TextDates.NET)** | The same date finder for .NET / C# | [NuGet](https://www.nuget.org/packages/TextDates) |
+| **[quantext](https://github.com/Abdulmoueed6Alvi/quantext)** | Find quantities and units in text, with unit conversion (TypeScript) | [npm](https://www.npmjs.com/package/quantext) |
+
 ### GitHub stats
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Abdulmoueed6Alvi&show_icons=true&hide_border=true"/>
